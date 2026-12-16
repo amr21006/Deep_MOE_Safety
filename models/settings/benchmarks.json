@@ -1,0 +1,154 @@
+{
+ "csv": "data/cohort_2015_feb2025.csv.gz",
+ "tasks": [
+  {
+   "name": "confirm",
+   "fold": "confirm",
+   "text": "strict",
+   "attrs": "intake",
+   "families": [
+    "Logistic regression",
+    "TF-IDF logistic regression",
+    "Support vector machine (RBF)",
+    "k-nearest neighbors",
+    "LightGBM",
+    "Histogram gradient boosting",
+    "Extra trees",
+    "Random forest",
+    "AdaBoost",
+    "MoE on sentence embeddings",
+    "Single expert on sentence embeddings",
+    "XGBoost",
+    "CatBoost"
+   ],
+   "frozen_configs": {
+    "Logistic regression": {
+     "C": 0.03
+    },
+    "TF-IDF logistic regression": {
+     "C": 10.0
+    },
+    "Support vector machine (RBF)": {
+     "C": 10.0,
+     "gamma_scale": 1.0
+    },
+    "k-nearest neighbors": {
+     "n_neighbors": 31,
+     "weights": "distance"
+    },
+    "LightGBM": {
+     "num_leaves": 15,
+     "learning_rate": 0.05
+    },
+    "Histogram gradient boosting": {
+     "max_leaf_nodes": 15,
+     "learning_rate": 0.05
+    },
+    "Extra trees": {
+     "max_features": 0.1,
+     "min_samples_leaf": 3
+    },
+    "Random forest": {
+     "max_features": 0.1,
+     "min_samples_leaf": 3
+    },
+    "AdaBoost": {
+     "n_estimators": 300,
+     "learning_rate": 0.5,
+     "depth": 2
+    },
+    "MoE on sentence embeddings": {
+     "d_model": 48,
+     "heads": 4,
+     "K": 4,
+     "hidden": 128,
+     "tau": 0.7,
+     "dropout": 0.1,
+     "lr": 0.0005,
+     "loss": "bce_pw",
+     "lb": 0.0
+    },
+    "Single expert on sentence embeddings": {
+     "d_model": 48,
+     "heads": 4,
+     "K": 1,
+     "hidden": 128,
+     "tau": 1.0,
+     "dropout": 0.1,
+     "lr": 0.0005,
+     "loss": [
+      "focal",
+      0.5,
+      1.0
+     ],
+     "lb": 0.0
+    },
+    "XGBoost": {
+     "max_depth": 4,
+     "learning_rate": 0.1
+    },
+    "CatBoost": {
+     "depth": 8,
+     "learning_rate": 0.1
+    }
+   }
+  },
+  {
+   "name": "confirmabl_strict_delete",
+   "fold": "confirm",
+   "text": "strict_delete",
+   "attrs": "intake",
+   "families": [
+    "TF-IDF logistic regression"
+   ],
+   "frozen_configs": {
+    "TF-IDF logistic regression": {
+     "C": 10.0
+    }
+   }
+  },
+  {
+   "name": "confirmabl_strict_pre",
+   "fold": "confirm",
+   "text": "strict_pre",
+   "attrs": "intake",
+   "families": [
+    "TF-IDF logistic regression"
+   ],
+   "frozen_configs": {
+    "TF-IDF logistic regression": {
+     "C": 10.0
+    }
+   }
+  },
+  {
+   "name": "confirmabl_outcome",
+   "fold": "confirm",
+   "text": "outcome",
+   "attrs": "intake",
+   "families": [
+    "TF-IDF logistic regression"
+   ],
+   "frozen_configs": {
+    "TF-IDF logistic regression": {
+     "C": 10.0
+    }
+   }
+  },
+  {
+   "name": "confirmabl_text_only",
+   "fold": "confirm",
+   "text": "strict",
+   "attrs": "none",
+   "families": [
+    "TF-IDF logistic regression"
+   ],
+   "frozen_configs": {
+    "TF-IDF logistic regression": {
+     "C": 10.0
+    }
+   }
+  }
+ ],
+ "fresh": "data/test_mar_dec2025.csv"
+}

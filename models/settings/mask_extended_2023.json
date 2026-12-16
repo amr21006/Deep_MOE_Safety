@@ -1,0 +1,47 @@
+{
+ "csv": "data/cohort_2015_feb2025.csv.gz",
+ "folds": [
+  "val2023"
+ ],
+ "seeds": [
+  42,
+  101,
+  2024
+ ],
+ "models": [
+  {
+   "name": "mask_strict",
+   "cfg": {
+    "lr": 5e-05,
+    "head_lr": 0.001,
+    "epochs": 4,
+    "loss": "bce",
+    "d": 64,
+    "hidden": 128,
+    "tau": 1.0,
+    "dropout": 0.1,
+    "lb": 0.0,
+    "design": "expert_attention",
+    "K": 4,
+    "text": "strict"
+   }
+  },
+  {
+   "name": "mask_extended",
+   "cfg": {
+    "lr": 5e-05,
+    "head_lr": 0.001,
+    "epochs": 4,
+    "loss": "bce",
+    "d": 64,
+    "hidden": 128,
+    "tau": 1.0,
+    "dropout": 0.1,
+    "lb": 0.0,
+    "design": "expert_attention",
+    "K": 4,
+    "text": "strict_ext"
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "development_to_feb2025": {
+  "n": 17663,
+  "empty_amputation": 0.3317,
+  "empty_other": 0.1621
+ },
+ "test_mar_dec2025": {
+  "n": 1491,
+  "empty_amputation": 0.166,
+  "empty_other": 0.0772
+ }
+}

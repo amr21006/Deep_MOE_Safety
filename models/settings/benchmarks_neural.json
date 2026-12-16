@@ -1,0 +1,30 @@
+{
+ "csv": "data/cohort_2015_feb2025.csv.gz",
+ "tasks": [
+  {
+   "name": "confirm",
+   "fold": "confirm",
+   "text": "strict",
+   "attrs": "intake",
+   "families": [
+    "Fine-tuned MPNet",
+    "FT-Transformer"
+   ],
+   "frozen_configs": {
+    "Fine-tuned MPNet": {
+     "lr": 5e-05,
+     "loss": "bce",
+     "epochs": 4
+    },
+    "FT-Transformer": {
+     "d": 64,
+     "layers": 2,
+     "dropout": 0.1,
+     "lr": 0.0001,
+     "loss": "bce"
+    }
+   }
+  }
+ ],
+ "fresh": "data/test_mar_dec2025.csv"
+}

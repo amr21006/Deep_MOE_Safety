@@ -1,0 +1,265 @@
+{
+ "screen_attr": {
+  "Nature (full code)": {
+   "codes_selected": 1,
+   "train_F1": 0.9824884792626728,
+   "coverage_train_amputations": 0.9852125693160814,
+   "F1_2023": 0.9886792452830189,
+   "precision_2023": 0.9849624060150376,
+   "recall_2023": 0.9924242424242424,
+   "TP": 262,
+   "FP": 4,
+   "FN": 2
+  },
+  "Part of Body (full code)": {
+   "codes_selected": 5,
+   "train_F1": 0.844322730145355,
+   "coverage_train_amputations": 0.9260628465804066,
+   "F1_2023": 0.8700361010830325,
+   "precision_2023": 0.8310344827586207,
+   "recall_2023": 0.9128787878787878,
+   "TP": 241,
+   "FP": 49,
+   "FN": 23
+  },
+  "Event (full code)": {
+   "codes_selected": 13,
+   "train_F1": 0.6647750304012972,
+   "coverage_train_amputations": 0.7578558225508318,
+   "F1_2023": 0.6886446886446886,
+   "precision_2023": 0.6666666666666666,
+   "recall_2023": 0.7121212121212122,
+   "TP": 188,
+   "FP": 94,
+   "FN": 76
+  },
+  "Source (full code)": {
+   "codes_selected": 49,
+   "train_F1": 0.46312319736299956,
+   "coverage_train_amputations": 0.5194085027726433,
+   "F1_2023": 0.4216417910447761,
+   "precision_2023": 0.41544117647058826,
+   "recall_2023": 0.42803030303030304,
+   "TP": 113,
+   "FP": 159,
+   "FN": 151
+  },
+  "Event division": {
+   "codes_selected": 1,
+   "train_F1": 0.5250228668496014,
+   "coverage_train_amputations": 0.928373382624769,
+   "F1_2023": 0.5627118644067797,
+   "precision_2023": 0.40096618357487923,
+   "recall_2023": 0.9431818181818182,
+   "TP": 249,
+   "FP": 372,
+   "FN": 15
+  },
+  "Source division": {
+   "codes_selected": 3,
+   "train_F1": 0.4023415191319246,
+   "coverage_train_amputations": 0.6511090573012939,
+   "F1_2023": 0.3946078431372549,
+   "precision_2023": 0.2916666666666667,
+   "recall_2023": 0.6098484848484849,
+   "TP": 161,
+   "FP": 391,
+   "FN": 103
+  },
+  "Primary NAICS": {
+   "codes_selected": 19,
+   "train_F1": 0.30575824175824173,
+   "coverage_train_amputations": 0.8036044362292052,
+   "F1_2023": 0.33054074638233055,
+   "precision_2023": 0.20686367969494757,
+   "recall_2023": 0.821969696969697,
+   "TP": 217,
+   "FP": 832,
+   "FN": 47
+  },
+  "Site location (1-degree cell)": {
+   "codes_selected": 87,
+   "train_F1": 0.2733797536154258,
+   "coverage_train_amputations": 0.589648798521257,
+   "F1_2023": 0.263653483992467,
+   "precision_2023": 0.17543859649122806,
+   "recall_2023": 0.5303030303030303,
+   "TP": 140,
+   "FP": 658,
+   "FN": 124
+  },
+  "Month": {
+   "codes_selected": 11,
+   "train_F1": 0.26698996430255273,
+   "coverage_train_amputations": 0.9158964879852126,
+   "F1_2023": 0.27376861397479957,
+   "precision_2023": 0.1612685560053981,
+   "recall_2023": 0.9053030303030303,
+   "TP": 239,
+   "FP": 1243,
+   "FN": 25
+  },
+  "Weekday": {
+   "codes_selected": 7,
+   "train_F1": 0.26548889706784445,
+   "coverage_train_amputations": 1.0,
+   "F1_2023": 0.27936507936507937,
+   "precision_2023": 0.16236162361623616,
+   "recall_2023": 1.0,
+   "TP": 264,
+   "FP": 1362,
+   "FN": 0
+  },
+  "Quarter": {
+   "codes_selected": 4,
+   "train_F1": 0.26548889706784445,
+   "coverage_train_amputations": 1.0,
+   "F1_2023": 0.27936507936507937,
+   "precision_2023": 0.16236162361623616,
+   "recall_2023": 1.0,
+   "TP": 264,
+   "FP": 1362,
+   "FN": 0
+  },
+  "Inspection flag": {
+   "codes_selected": 1,
+   "train_F1": 0.2767889575009081,
+   "coverage_train_amputations": 0.7042513863216266,
+   "F1_2023": 0.27932960893854747,
+   "precision_2023": 0.1769464105156724,
+   "recall_2023": 0.6628787878787878,
+   "TP": 175,
+   "FP": 814,
+   "FN": 89
+  },
+  "Secondary-source flag": {
+   "codes_selected": 1,
+   "train_F1": 0.3027214155207231,
+   "coverage_train_amputations": 0.7273567467652495,
+   "F1_2023": 0.3957894736842105,
+   "precision_2023": 0.27405247813411077,
+   "recall_2023": 0.7121212121212122,
+   "TP": 188,
+   "FP": 498,
+   "FN": 76
+  },
+  "_evaluation_on_2022": {
+   "Nature (full code)": {
+    "F1_2022": 0.988399071925754,
+    "codes_selected": 1
+   },
+   "Part of Body (full code)": {
+    "F1_2022": 0.7715736040609137,
+    "codes_selected": 5
+   },
+   "Event (full code)": {
+    "F1_2022": 0.6991525423728814,
+    "codes_selected": 13
+   },
+   "Source (full code)": {
+    "F1_2022": 0.4612159329140461,
+    "codes_selected": 48
+   },
+   "Event division": {
+    "F1_2022": 0.5342281879194631,
+    "codes_selected": 1
+   },
+   "Source division": {
+    "F1_2022": 0.3559322033898305,
+    "codes_selected": 3
+   },
+   "Primary NAICS": {
+    "F1_2022": 0.28003314001657,
+    "codes_selected": 20
+   },
+   "Site location (1-degree cell)": {
+    "F1_2022": 0.2018140589569161,
+    "codes_selected": 77
+   },
+   "Month": {
+    "F1_2022": 0.24387177875549967,
+    "codes_selected": 11
+   },
+   "Weekday": {
+    "F1_2022": 0.24841132293471982,
+    "codes_selected": 7
+   },
+   "Quarter": {
+    "F1_2022": 0.24841132293471982,
+    "codes_selected": 4
+   },
+   "Inspection flag": {
+    "F1_2022": 0.24007060900264784,
+    "codes_selected": 1
+   },
+   "Secondary-source flag": {
+    "F1_2022": 0.35587188612099646,
+    "codes_selected": 1
+   }
+  }
+ },
+ "tree_check": {
+  "depth_3_all_admitted": {
+   "best_F1_2023_any_threshold": 0.5595505617977528,
+   "AP_2023": 0.4323477500904347,
+   "importances": {
+    "event_div": 0.963781681545102,
+    "source_div": 0.033695299374905646,
+    "naics": 0.0,
+    "lat": 0.002523019079992302,
+    "lon": 0.0,
+    "month": 0.0,
+    "weekday": 0.0,
+    "quarter": 0.0,
+    "inspection": 0.0,
+    "secondary": 0.0
+   }
+  },
+  "depth_3_without_inspection": {
+   "best_F1_2023_any_threshold": 0.5595505617977528,
+   "AP_2023": 0.4323477500904347,
+   "importances": {
+    "event_div": 0.9637816815451062,
+    "source_div": 0.03369529937490767,
+    "naics": 0.0,
+    "lat": 0.0025230190799860716,
+    "lon": 0.0,
+    "month": 0.0,
+    "weekday": 0.0,
+    "quarter": 0.0,
+    "secondary": 0.0
+   }
+  },
+  "depth_5_all_admitted": {
+   "best_F1_2023_any_threshold": 0.5764294049008168,
+   "AP_2023": 0.493449411449726,
+   "importances": {
+    "event_div": 0.9251611037484523,
+    "source_div": 0.049030748292928104,
+    "naics": 0.0051745838968801396,
+    "lat": 0.0030575007207801932,
+    "lon": 0.0022247578354122814,
+    "month": 0.0,
+    "weekday": 0.0014469921630609164,
+    "quarter": 0.0004274553878138232,
+    "inspection": 0.0018744800532771774,
+    "secondary": 0.011602377901394992
+   }
+  },
+  "depth_5_without_inspection": {
+   "best_F1_2023_any_threshold": 0.5764294049008168,
+   "AP_2023": 0.48083470370621434,
+   "importances": {
+    "event_div": 0.9263559862021753,
+    "source_div": 0.04909407345931959,
+    "naics": 0.004465523004325815,
+    "lat": 0.0035639006211804704,
+    "lon": 0.0024962890643294724,
+    "month": 0.0009580038024677803,
+    "weekday": 0.0014488610111344229,
+    "quarter": 0.0,
+    "secondary": 0.011617362835067117
+   }
+  }
+ }
+}

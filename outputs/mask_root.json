@@ -1,0 +1,17 @@
+{
+ "data": "development years only",
+ "n_narratives": 17663,
+ "n_severe_or_severely": 242,
+ "pct": 1.4,
+ "amputation_share_among_them": 0.07,
+ "amputation_share_overall": 0.153,
+ "tfidf_lr_val2023_AP": {
+  "outcome mask (root sever\\w*)": 0.958,
+  "outcome mask with the narrow root sever(ed|ing|ance|s), which keeps severe, severely and severity": 0.9575
+ },
+ "tfidf_lr_with_attributes_val2023_AP": {
+  "outcome mask (root sever\\w*)": 0.9598,
+  "outcome mask with the narrow root sever(ed|ing|ance|s), which keeps severe, severely and severity": 0.9599
+ },
+ "difference": -0.0005
+}

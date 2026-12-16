@@ -1,0 +1,48 @@
+{
+ "csv": "data/cohort_2015_feb2025.csv.gz",
+ "fresh": "data/test_mar_dec2025.csv",
+ "folds": [
+  "confirm"
+ ],
+ "seeds": [
+  42,
+  101,
+  2024,
+  7,
+  123
+ ],
+ "models": [
+  {
+   "name": "pooled_head",
+   "cfg": {
+    "lr": 5e-05,
+    "head_lr": 0.001,
+    "epochs": 4,
+    "loss": "bce",
+    "d": 64,
+    "hidden": 128,
+    "tau": 1.0,
+    "dropout": 0.1,
+    "lb": 0.0,
+    "design": "pooled_head",
+    "K": 4
+   }
+  },
+  {
+   "name": "pooled_head_single",
+   "cfg": {
+    "lr": 5e-05,
+    "head_lr": 0.001,
+    "epochs": 4,
+    "loss": "bce",
+    "d": 64,
+    "hidden": 128,
+    "tau": 1.0,
+    "dropout": 0.1,
+    "lb": 0.0,
+    "design": "pooled_head",
+    "K": 1
+   }
+  }
+ ]
+}

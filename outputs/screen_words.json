@@ -1,0 +1,1391 @@
+{
+ "trivial_all_positive_F1_2023": 0.27936507936507937,
+ "unmasked": {
+  "vocabulary": 4107,
+  "greedy_rule": {
+   "ngrams_selected": 34,
+   "first_ngrams": [
+    "amputating his",
+    "amputations",
+    "blade amputated",
+    "hand amputating",
+    "in fingertip",
+    "in partial",
+    "medically",
+    "partial amputation",
+    "second knuckle",
+    "fingertip amputation",
+    "amputation to",
+    "an amputation",
+    "amputated the",
+    "amputated at",
+    "amputated his",
+    "amputation",
+    "amputated between",
+    "and amputated",
+    "partially amputated",
+    "pinky fingertip"
+   ],
+   "train_F1": 0.958041958041958,
+   "F1_2023": 0.9829867674858223,
+   "precision_2023": 0.9811320754716981,
+   "recall_2023": 0.9848484848484849,
+   "TP": 260,
+   "FP": 5,
+   "FN": 4
+  },
+  "top_single_by_train_F1": [
+   {
+    "ngram": "finger",
+    "train_F1": 0.6503937007874016,
+    "train_purity": 0.75273390036452,
+    "F1_2023": 0.6473214285714286,
+    "precision_2023": 0.7880434782608695,
+    "recall_2023": 0.5492424242424242,
+    "TP": 145,
+    "FP": 39,
+    "FN": 119
+   },
+   {
+    "ngram": "amputated",
+    "train_F1": 0.594282043045294,
+    "train_purity": 0.9747102212855637,
+    "F1_2023": 0.5851063829787234,
+    "precision_2023": 0.9821428571428571,
+    "recall_2023": 0.4166666666666667,
+    "TP": 110,
+    "FP": 2,
+    "FN": 154
+   },
+   {
+    "ngram": "amputation",
+    "train_F1": 0.5223577235772358,
+    "train_purity": 0.9784263959390863,
+    "F1_2023": 0.6598984771573604,
+    "precision_2023": 1.0,
+    "recall_2023": 0.49242424242424243,
+    "TP": 130,
+    "FP": 0,
+    "FN": 134
+   },
+   {
+    "ngram": "fingertip",
+    "train_F1": 0.46078431372549017,
+    "train_purity": 0.9508670520231214,
+    "F1_2023": 0.4943181818181818,
+    "precision_2023": 0.9886363636363636,
+    "recall_2023": 0.32954545454545453,
+    "TP": 87,
+    "FP": 1,
+    "FN": 177
+   },
+   {
+    "ngram": "caught",
+    "train_F1": 0.4094852515905147,
+    "train_purity": 0.5471406491499228,
+    "F1_2023": 0.4439252336448598,
+    "precision_2023": 0.5792682926829268,
+    "recall_2023": 0.35984848484848486,
+    "TP": 95,
+    "FP": 69,
+    "FN": 169
+   },
+   {
+    "ngram": "between",
+    "train_F1": 0.3919191919191919,
+    "train_purity": 0.5219062259800153,
+    "F1_2023": 0.36982968369829683,
+    "precision_2023": 0.5170068027210885,
+    "recall_2023": 0.2878787878787879,
+    "TP": 76,
+    "FP": 71,
+    "FN": 188
+   },
+   {
+    "ngram": "left",
+    "train_F1": 0.372356495468278,
+    "train_purity": 0.3148148148148148,
+    "F1_2023": 0.3425076452599388,
+    "precision_2023": 0.28717948717948716,
+    "recall_2023": 0.42424242424242425,
+    "TP": 112,
+    "FP": 278,
+    "FN": 152
+   },
+   {
+    "ngram": "middle",
+    "train_F1": 0.3638948116560056,
+    "train_purity": 0.7876923076923077,
+    "F1_2023": 0.41260744985673353,
+    "precision_2023": 0.8470588235294118,
+    "recall_2023": 0.2727272727272727,
+    "TP": 72,
+    "FP": 13,
+    "FN": 192
+   },
+   {
+    "ngram": "index",
+    "train_F1": 0.3538625845496618,
+    "train_purity": 0.7705426356589147,
+    "F1_2023": 0.39080459770114945,
+    "precision_2023": 0.8095238095238095,
+    "recall_2023": 0.25757575757575757,
+    "TP": 68,
+    "FP": 16,
+    "FN": 196
+   },
+   {
+    "ngram": "between the",
+    "train_F1": 0.3446075303126994,
+    "train_purity": 0.5567010309278351,
+    "F1_2023": 0.3010752688172043,
+    "precision_2023": 0.5185185185185185,
+    "recall_2023": 0.21212121212121213,
+    "TP": 56,
+    "FP": 52,
+    "FN": 208
+   }
+  ],
+  "high_purity_ngrams": 61,
+  "high_purity_coverage_train_amputations": 0.9533271719038817,
+  "high_purity_rule_2023": {
+   "F1_2023": 0.9849056603773585,
+   "precision_2023": 0.981203007518797,
+   "recall_2023": 0.9886363636363636,
+   "TP": 261,
+   "FP": 5,
+   "FN": 3
+  }
+ },
+ "outcome": {
+  "vocabulary": 4047,
+  "greedy_rule": {
+   "ngrams_selected": 70,
+   "first_ngrams": [
+    "in fingertip",
+    "in partial",
+    "medically",
+    "second knuckle",
+    "partial maskplaceholder",
+    "fingertip maskplaceholder",
+    "pinky fingertip",
+    "surgically maskplaceholder",
+    "fingertip was",
+    "ring fingertip",
+    "partially maskplaceholder",
+    "employee fingertip",
+    "saw maskplaceholder",
+    "partial",
+    "middle fingertip",
+    "bone loss",
+    "first knuckle",
+    "no bone",
+    "fingertip",
+    "first joint"
+   ],
+   "train_F1": 0.8487084870848709,
+   "F1_2023": 0.8541300527240774,
+   "precision_2023": 0.7967213114754098,
+   "recall_2023": 0.9204545454545454,
+   "TP": 243,
+   "FP": 62,
+   "FN": 21
+  },
+  "top_single_by_train_F1": [
+   {
+    "ngram": "finger",
+    "train_F1": 0.6503937007874016,
+    "train_purity": 0.75273390036452,
+    "F1_2023": 0.6473214285714286,
+    "precision_2023": 0.7880434782608695,
+    "recall_2023": 0.5492424242424242,
+    "TP": 145,
+    "FP": 39,
+    "FN": 119
+   },
+   {
+    "ngram": "fingertip",
+    "train_F1": 0.46078431372549017,
+    "train_purity": 0.9508670520231214,
+    "F1_2023": 0.4943181818181818,
+    "precision_2023": 0.9886363636363636,
+    "recall_2023": 0.32954545454545453,
+    "TP": 87,
+    "FP": 1,
+    "FN": 177
+   },
+   {
+    "ngram": "caught",
+    "train_F1": 0.4094852515905147,
+    "train_purity": 0.5471406491499228,
+    "F1_2023": 0.4439252336448598,
+    "precision_2023": 0.5792682926829268,
+    "recall_2023": 0.35984848484848486,
+    "TP": 95,
+    "FP": 69,
+    "FN": 169
+   },
+   {
+    "ngram": "between",
+    "train_F1": 0.3919191919191919,
+    "train_purity": 0.5219062259800153,
+    "F1_2023": 0.36982968369829683,
+    "precision_2023": 0.5170068027210885,
+    "recall_2023": 0.2878787878787879,
+    "TP": 76,
+    "FP": 71,
+    "FN": 188
+   },
+   {
+    "ngram": "left",
+    "train_F1": 0.372356495468278,
+    "train_purity": 0.3148148148148148,
+    "F1_2023": 0.3425076452599388,
+    "precision_2023": 0.28717948717948716,
+    "recall_2023": 0.42424242424242425,
+    "TP": 112,
+    "FP": 278,
+    "FN": 152
+   },
+   {
+    "ngram": "middle",
+    "train_F1": 0.3638948116560056,
+    "train_purity": 0.7876923076923077,
+    "F1_2023": 0.41260744985673353,
+    "precision_2023": 0.8470588235294118,
+    "recall_2023": 0.2727272727272727,
+    "TP": 72,
+    "FP": 13,
+    "FN": 192
+   },
+   {
+    "ngram": "maskplaceholder",
+    "train_F1": 0.36259442563167493,
+    "train_purity": 0.22324387896931466,
+    "F1_2023": 0.34765366820885657,
+    "precision_2023": 0.21056845476381106,
+    "recall_2023": 0.9962121212121212,
+    "TP": 263,
+    "FP": 986,
+    "FN": 1
+   },
+   {
+    "ngram": "index",
+    "train_F1": 0.3538625845496618,
+    "train_purity": 0.7705426356589147,
+    "F1_2023": 0.39080459770114945,
+    "precision_2023": 0.8095238095238095,
+    "recall_2023": 0.25757575757575757,
+    "TP": 68,
+    "FP": 16,
+    "FN": 196
+   },
+   {
+    "ngram": "between the",
+    "train_F1": 0.3446075303126994,
+    "train_purity": 0.5567010309278351,
+    "F1_2023": 0.3010752688172043,
+    "precision_2023": 0.5185185185185185,
+    "recall_2023": 0.21212121212121213,
+    "TP": 56,
+    "FP": 52,
+    "FN": 208
+   },
+   {
+    "ngram": "finger was",
+    "train_F1": 0.34355374953823425,
+    "train_purity": 0.856353591160221,
+    "F1_2023": 0.3870967741935484,
+    "precision_2023": 0.8571428571428571,
+    "recall_2023": 0.25,
+    "TP": 66,
+    "FP": 11,
+    "FN": 198
+   }
+  ],
+  "high_purity_ngrams": 34,
+  "high_purity_coverage_train_amputations": 0.583641404805915,
+  "high_purity_rule_2023": {
+   "F1_2023": 0.7772727272727272,
+   "precision_2023": 0.9715909090909091,
+   "recall_2023": 0.6477272727272727,
+   "TP": 171,
+   "FP": 5,
+   "FN": 93
+  },
+  "placeholder_rule": {
+   "amputation_share": 0.9703153988868275,
+   "other_share": 0.632816675574559,
+   "F1_2023": 0.34765366820885657,
+   "n_any": 12087
+  },
+  "body_part_lexicon_rule": {
+   "pattern": "\\b(finger\\w*|thumb\\w*|digit\\w*|tips?|knuckle\\w*|toes?|hands?|phalan\\w*|pink(?:y|ie)\\w*)\\b",
+   "F1_2023": 0.7142857142857143,
+   "precision_2023": 0.573394495412844,
+   "recall_2023": 0.946969696969697,
+   "TP": 250,
+   "FP": 186,
+   "FN": 14,
+   "share_amputation_all": 0.9606679035250464,
+   "share_other_all": 0.14130144307856762
+  }
+ },
+ "strict": {
+  "vocabulary": 3599,
+  "greedy_rule": {
+   "ngrams_selected": 75,
+   "first_ngrams": [
+    "maskplaceholder without",
+    "glove was",
+    "no maskplaceholder",
+    "blade resulting",
+    "maskplaceholder had",
+    "using table",
+    "pinching",
+    "closed on",
+    "without",
+    "the belt",
+    "the pulley",
+    "be maskplaceholder",
+    "point between",
+    "and pulley",
+    "pulley",
+    "were caught",
+    "band saw",
+    "sheave",
+    "the tip",
+    "maskplaceholder at"
+   ],
+   "train_F1": 0.6982562547384382,
+   "F1_2023": 0.6762360446570973,
+   "precision_2023": 0.5840220385674931,
+   "recall_2023": 0.803030303030303,
+   "TP": 212,
+   "FP": 151,
+   "FN": 52
+  },
+  "top_single_by_train_F1": [
+   {
+    "ngram": "maskplaceholder was",
+    "train_F1": 0.5048377916903815,
+    "train_purity": 0.6570370370370371,
+    "F1_2023": 0.5458715596330275,
+    "precision_2023": 0.6918604651162791,
+    "recall_2023": 0.45075757575757575,
+    "TP": 119,
+    "FP": 53,
+    "FN": 145
+   },
+   {
+    "ngram": "maskplaceholder maskplaceholder",
+    "train_F1": 0.4240529164161154,
+    "train_purity": 0.2866200617785726,
+    "F1_2023": 0.41181736794986573,
+    "precision_2023": 0.2696365767878077,
+    "recall_2023": 0.8712121212121212,
+    "TP": 230,
+    "FP": 623,
+    "FN": 34
+   },
+   {
+    "ngram": "caught",
+    "train_F1": 0.4094852515905147,
+    "train_purity": 0.5471406491499228,
+    "F1_2023": 0.4439252336448598,
+    "precision_2023": 0.5792682926829268,
+    "recall_2023": 0.35984848484848486,
+    "TP": 95,
+    "FP": 69,
+    "FN": 169
+   },
+   {
+    "ngram": "between",
+    "train_F1": 0.3919191919191919,
+    "train_purity": 0.5219062259800153,
+    "F1_2023": 0.36982968369829683,
+    "precision_2023": 0.5170068027210885,
+    "recall_2023": 0.2878787878787879,
+    "TP": 76,
+    "FP": 71,
+    "FN": 188
+   },
+   {
+    "ngram": "left maskplaceholder",
+    "train_F1": 0.3903232364301687,
+    "train_purity": 0.3484573502722323,
+    "F1_2023": 0.37333333333333335,
+    "precision_2023": 0.3333333333333333,
+    "recall_2023": 0.42424242424242425,
+    "TP": 112,
+    "FP": 224,
+    "FN": 152
+   },
+   {
+    "ngram": "left",
+    "train_F1": 0.372356495468278,
+    "train_purity": 0.3148148148148148,
+    "F1_2023": 0.3425076452599388,
+    "precision_2023": 0.28717948717948716,
+    "recall_2023": 0.42424242424242425,
+    "TP": 112,
+    "FP": 278,
+    "FN": 152
+   },
+   {
+    "ngram": "the maskplaceholder",
+    "train_F1": 0.3547974413646055,
+    "train_purity": 0.32937450514647665,
+    "F1_2023": 0.29605263157894735,
+    "precision_2023": 0.2616279069767442,
+    "recall_2023": 0.3409090909090909,
+    "TP": 90,
+    "FP": 254,
+    "FN": 174
+   },
+   {
+    "ngram": "between the",
+    "train_F1": 0.3446075303126994,
+    "train_purity": 0.5567010309278351,
+    "F1_2023": 0.3010752688172043,
+    "precision_2023": 0.5185185185185185,
+    "recall_2023": 0.21212121212121213,
+    "TP": 56,
+    "FP": 52,
+    "FN": 208
+   },
+   {
+    "ngram": "right maskplaceholder",
+    "train_F1": 0.306547619047619,
+    "train_purity": 0.28385826771653544,
+    "F1_2023": 0.3197278911564626,
+    "precision_2023": 0.29012345679012347,
+    "recall_2023": 0.3560606060606061,
+    "TP": 94,
+    "FP": 230,
+    "FN": 170
+   },
+   {
+    "ngram": "his",
+    "train_F1": 0.2964577656675749,
+    "train_purity": 0.21020092735703247,
+    "F1_2023": 0.30538922155688625,
+    "precision_2023": 0.2524752475247525,
+    "recall_2023": 0.38636363636363635,
+    "TP": 102,
+    "FP": 302,
+    "FN": 162
+   }
+  ],
+  "high_purity_ngrams": 2,
+  "high_purity_coverage_train_amputations": 0.009242144177449169,
+  "high_purity_rule_2023": {
+   "F1_2023": 0.015037593984962405,
+   "precision_2023": 1.0,
+   "recall_2023": 0.007575757575757576,
+   "TP": 2,
+   "FP": 0,
+   "FN": 262
+  },
+  "placeholder_rule": {
+   "amputation_share": 0.9992578849721707,
+   "other_share": 0.9458177445216461,
+   "F1_2023": 0.28664495114006516,
+   "n_any": 16850
+  },
+  "body_part_lexicon_rule": {
+   "pattern": "\\b(finger\\w*|thumb\\w*|digit\\w*|tips?|knuckle\\w*|toes?|hands?|phalan\\w*|pink(?:y|ie)\\w*)\\b",
+   "F1_2023": 0.09968847352024922,
+   "precision_2023": 0.2807017543859649,
+   "recall_2023": 0.06060606060606061,
+   "TP": 16,
+   "FP": 41,
+   "FN": 248,
+   "share_amputation_all": 0.060111317254174394,
+   "share_other_all": 0.024518973810796367
+  }
+ },
+ "strict_delete": {
+  "vocabulary": 3628,
+  "greedy_rule": {
+   "ngrams_selected": 86,
+   "first_ngrams": [
+    "an of",
+    "in of",
+    "glove was",
+    "the was",
+    "left at",
+    "blade resulting",
+    "using table",
+    "pinching",
+    "closed on",
+    "without",
+    "the belt",
+    "the pulley",
+    "point between",
+    "and pulley",
+    "pulley",
+    "were caught",
+    "band saw",
+    "sheave",
+    "the tip",
+    "left were"
+   ],
+   "train_F1": 0.7095361337845909,
+   "F1_2023": 0.674457429048414,
+   "precision_2023": 0.6029850746268657,
+   "recall_2023": 0.7651515151515151,
+   "TP": 202,
+   "FP": 133,
+   "FN": 62
+  },
+  "top_single_by_train_F1": [
+   {
+    "ngram": "caught",
+    "train_F1": 0.4094852515905147,
+    "train_purity": 0.5471406491499228,
+    "F1_2023": 0.4439252336448598,
+    "precision_2023": 0.5792682926829268,
+    "recall_2023": 0.35984848484848486,
+    "TP": 95,
+    "FP": 69,
+    "FN": 169
+   },
+   {
+    "ngram": "between",
+    "train_F1": 0.3919191919191919,
+    "train_purity": 0.5219062259800153,
+    "F1_2023": 0.36982968369829683,
+    "precision_2023": 0.5170068027210885,
+    "recall_2023": 0.2878787878787879,
+    "TP": 76,
+    "FP": 71,
+    "FN": 188
+   },
+   {
+    "ngram": "left",
+    "train_F1": 0.372356495468278,
+    "train_purity": 0.3148148148148148,
+    "F1_2023": 0.3425076452599388,
+    "precision_2023": 0.28717948717948716,
+    "recall_2023": 0.42424242424242425,
+    "TP": 112,
+    "FP": 278,
+    "FN": 152
+   },
+   {
+    "ngram": "between the",
+    "train_F1": 0.3446075303126994,
+    "train_purity": 0.5567010309278351,
+    "F1_2023": 0.3010752688172043,
+    "precision_2023": 0.5185185185185185,
+    "recall_2023": 0.21212121212121213,
+    "TP": 56,
+    "FP": 52,
+    "FN": 208
+   },
+   {
+    "ngram": "and the",
+    "train_F1": 0.3037511436413541,
+    "train_purity": 0.3007246376811594,
+    "F1_2023": 0.2813102119460501,
+    "precision_2023": 0.28627450980392155,
+    "recall_2023": 0.2765151515151515,
+    "TP": 73,
+    "FP": 182,
+    "FN": 191
+   },
+   {
+    "ngram": "his",
+    "train_F1": 0.2964577656675749,
+    "train_purity": 0.21020092735703247,
+    "F1_2023": 0.30538922155688625,
+    "precision_2023": 0.2524752475247525,
+    "recall_2023": 0.38636363636363635,
+    "TP": 102,
+    "FP": 302,
+    "FN": 162
+   },
+   {
+    "ngram": "of",
+    "train_F1": 0.2901970954356846,
+    "train_purity": 0.20169430425378515,
+    "F1_2023": 0.2794759825327511,
+    "precision_2023": 0.19631901840490798,
+    "recall_2023": 0.48484848484848486,
+    "TP": 128,
+    "FP": 524,
+    "FN": 136
+   },
+   {
+    "ngram": "right",
+    "train_F1": 0.2898264984227129,
+    "train_purity": 0.2527510316368638,
+    "F1_2023": 0.3094098883572568,
+    "precision_2023": 0.26721763085399447,
+    "recall_2023": 0.36742424242424243,
+    "TP": 97,
+    "FP": 266,
+    "FN": 167
+   },
+   {
+    "ngram": "was",
+    "train_F1": 0.28034499684454106,
+    "train_purity": 0.16524758204513515,
+    "F1_2023": 0.2812324929971989,
+    "precision_2023": 0.16502301117685733,
+    "recall_2023": 0.9507575757575758,
+    "TP": 251,
+    "FP": 1270,
+    "FN": 13
+   },
+   {
+    "ngram": "employee was",
+    "train_F1": 0.2763229466158987,
+    "train_purity": 0.16609061186361512,
+    "F1_2023": 0.2778750729713952,
+    "precision_2023": 0.1642512077294686,
+    "recall_2023": 0.9015151515151515,
+    "TP": 238,
+    "FP": 1211,
+    "FN": 26
+   }
+  ],
+  "high_purity_ngrams": 2,
+  "high_purity_coverage_train_amputations": 0.0633086876155268,
+  "high_purity_rule_2023": {
+   "F1_2023": 0.15807560137457044,
+   "precision_2023": 0.8518518518518519,
+   "recall_2023": 0.08712121212121213,
+   "TP": 23,
+   "FP": 4,
+   "FN": 241
+  }
+ },
+ "outcome_sentence": {
+  "vocabulary": 2983,
+  "greedy_rule": {
+   "ngrams_selected": 109,
+   "first_ngrams": [
+    "finger between",
+    "finger got",
+    "pinching",
+    "the belt",
+    "pinch point",
+    "rotating",
+    "finger was",
+    "employee finger",
+    "pinched his",
+    "pinky finger",
+    "his fingers",
+    "right middle",
+    "left middle",
+    "tip of",
+    "table saw",
+    "were caught",
+    "guarded",
+    "fingers were",
+    "pulley",
+    "hand on"
+   ],
+   "train_F1": 0.43422680412371134,
+   "F1_2023": 0.4478114478114478,
+   "precision_2023": 0.403030303030303,
+   "recall_2023": 0.5037878787878788,
+   "TP": 133,
+   "FP": 197,
+   "FN": 131
+  },
+  "top_single_by_train_F1": [
+   {
+    "ngram": "finger",
+    "train_F1": 0.22762430939226522,
+    "train_purity": 0.5607985480943739,
+    "F1_2023": 0.22153846153846155,
+    "precision_2023": 0.5901639344262295,
+    "recall_2023": 0.13636363636363635,
+    "TP": 36,
+    "FP": 25,
+    "FN": 228
+   },
+   {
+    "ngram": "was",
+    "train_F1": 0.22541512518282714,
+    "train_purity": 0.13849244106142297,
+    "F1_2023": 0.25374105400130126,
+    "precision_2023": 0.15318146111547526,
+    "recall_2023": 0.7386363636363636,
+    "TP": 195,
+    "FP": 1078,
+    "FN": 69
+   },
+   {
+    "ngram": "employee was",
+    "train_F1": 0.21606805293005668,
+    "train_purity": 0.13581273764258556,
+    "F1_2023": 0.24982841455044613,
+    "precision_2023": 0.15255658005029338,
+    "recall_2023": 0.6893939393939394,
+    "TP": 182,
+    "FP": 1011,
+    "FN": 82
+   },
+   {
+    "ngram": "employee",
+    "train_F1": 0.20207612456747406,
+    "train_purity": 0.12120653076284475,
+    "F1_2023": 0.2475,
+    "precision_2023": 0.14820359281437126,
+    "recall_2023": 0.75,
+    "TP": 198,
+    "FP": 1138,
+    "FN": 66
+   },
+   {
+    "ngram": "an",
+    "train_F1": 0.19805398618957942,
+    "train_purity": 0.11928166351606806,
+    "F1_2023": 0.2451042324699937,
+    "precision_2023": 0.1470811220621683,
+    "recall_2023": 0.7348484848484849,
+    "TP": 194,
+    "FP": 1125,
+    "FN": 70
+   },
+   {
+    "ngram": "an employee",
+    "train_F1": 0.19795441733107835,
+    "train_purity": 0.11986735589583536,
+    "F1_2023": 0.24516129032258063,
+    "precision_2023": 0.14774494556765164,
+    "recall_2023": 0.7196969696969697,
+    "TP": 190,
+    "FP": 1096,
+    "FN": 74
+   },
+   {
+    "ngram": "between",
+    "train_F1": 0.18635261517145826,
+    "train_purity": 0.37206085753803597,
+    "F1_2023": 0.207492795389049,
+    "precision_2023": 0.43373493975903615,
+    "recall_2023": 0.13636363636363635,
+    "TP": 36,
+    "FP": 47,
+    "FN": 228
+   },
+   {
+    "ngram": "the",
+    "train_F1": 0.18414591371448613,
+    "train_purity": 0.11363636363636363,
+    "F1_2023": 0.233502538071066,
+    "precision_2023": 0.14439461883408072,
+    "recall_2023": 0.6098484848484849,
+    "TP": 161,
+    "FP": 954,
+    "FN": 103
+   },
+   {
+    "ngram": "of",
+    "train_F1": 0.17108133374883142,
+    "train_purity": 0.12905500705218617,
+    "F1_2023": 0.20127388535031848,
+    "precision_2023": 0.15163147792706333,
+    "recall_2023": 0.29924242424242425,
+    "TP": 79,
+    "FP": 442,
+    "FN": 185
+   },
+   {
+    "ngram": "caught",
+    "train_F1": 0.16830985915492955,
+    "train_purity": 0.35355029585798814,
+    "F1_2023": 0.22841225626740946,
+    "precision_2023": 0.43157894736842106,
+    "recall_2023": 0.1553030303030303,
+    "TP": 41,
+    "FP": 54,
+    "FN": 223
+   }
+  ],
+  "high_purity_ngrams": 0,
+  "high_purity_coverage_train_amputations": 0.0,
+  "high_purity_rule_2023": {
+   "F1_2023": 0.0,
+   "precision_2023": 0.0,
+   "recall_2023": 0.0,
+   "TP": 0,
+   "FP": 0,
+   "FN": 264
+  }
+ },
+ "strict_sentence": {
+  "vocabulary": 2802,
+  "greedy_rule": {
+   "ngrams_selected": 117,
+   "first_ngrams": [
+    "pinching",
+    "the belt",
+    "pinch point",
+    "rotating",
+    "pinched his",
+    "table saw",
+    "were caught",
+    "guarded",
+    "pulley",
+    "was unguarded",
+    "smashed",
+    "pinch",
+    "and pinched",
+    "was pinched",
+    "maskplaceholder got",
+    "pinched between",
+    "the hopper",
+    "drill bit",
+    "his glove",
+    "an auger"
+   ],
+   "train_F1": 0.4137129575828007,
+   "F1_2023": 0.4043887147335423,
+   "precision_2023": 0.3449197860962567,
+   "recall_2023": 0.48863636363636365,
+   "TP": 129,
+   "FP": 245,
+   "FN": 135
+  },
+  "top_single_by_train_F1": [
+   {
+    "ngram": "was",
+    "train_F1": 0.22541512518282714,
+    "train_purity": 0.13849244106142297,
+    "F1_2023": 0.25374105400130126,
+    "precision_2023": 0.15318146111547526,
+    "recall_2023": 0.7386363636363636,
+    "TP": 195,
+    "FP": 1078,
+    "FN": 69
+   },
+   {
+    "ngram": "employee was",
+    "train_F1": 0.21606805293005668,
+    "train_purity": 0.13581273764258556,
+    "F1_2023": 0.24982841455044613,
+    "precision_2023": 0.15255658005029338,
+    "recall_2023": 0.6893939393939394,
+    "TP": 182,
+    "FP": 1011,
+    "FN": 82
+   },
+   {
+    "ngram": "employee",
+    "train_F1": 0.20207612456747406,
+    "train_purity": 0.12120653076284475,
+    "F1_2023": 0.2475,
+    "precision_2023": 0.14820359281437126,
+    "recall_2023": 0.75,
+    "TP": 198,
+    "FP": 1138,
+    "FN": 66
+   },
+   {
+    "ngram": "an",
+    "train_F1": 0.19805398618957942,
+    "train_purity": 0.11928166351606806,
+    "F1_2023": 0.2451042324699937,
+    "precision_2023": 0.1470811220621683,
+    "recall_2023": 0.7348484848484849,
+    "TP": 194,
+    "FP": 1125,
+    "FN": 70
+   },
+   {
+    "ngram": "an employee",
+    "train_F1": 0.19795441733107835,
+    "train_purity": 0.11986735589583536,
+    "F1_2023": 0.24516129032258063,
+    "precision_2023": 0.14774494556765164,
+    "recall_2023": 0.7196969696969697,
+    "TP": 190,
+    "FP": 1096,
+    "FN": 74
+   },
+   {
+    "ngram": "between",
+    "train_F1": 0.18635261517145826,
+    "train_purity": 0.37206085753803597,
+    "F1_2023": 0.207492795389049,
+    "precision_2023": 0.43373493975903615,
+    "recall_2023": 0.13636363636363635,
+    "TP": 36,
+    "FP": 47,
+    "FN": 228
+   },
+   {
+    "ngram": "the",
+    "train_F1": 0.18414591371448613,
+    "train_purity": 0.11363636363636363,
+    "F1_2023": 0.233502538071066,
+    "precision_2023": 0.14439461883408072,
+    "recall_2023": 0.6098484848484849,
+    "TP": 161,
+    "FP": 954,
+    "FN": 103
+   },
+   {
+    "ngram": "of",
+    "train_F1": 0.17108133374883142,
+    "train_purity": 0.12905500705218617,
+    "F1_2023": 0.20127388535031848,
+    "precision_2023": 0.15163147792706333,
+    "recall_2023": 0.29924242424242425,
+    "TP": 79,
+    "FP": 442,
+    "FN": 185
+   },
+   {
+    "ngram": "caught",
+    "train_F1": 0.16830985915492955,
+    "train_purity": 0.35355029585798814,
+    "F1_2023": 0.22841225626740946,
+    "precision_2023": 0.43157894736842106,
+    "recall_2023": 0.1553030303030303,
+    "TP": 41,
+    "FP": 54,
+    "FN": 223
+   },
+   {
+    "ngram": "to",
+    "train_F1": 0.16351583599312544,
+    "train_purity": 0.11133400200601805,
+    "F1_2023": 0.1865671641791045,
+    "precision_2023": 0.12376237623762376,
+    "recall_2023": 0.3787878787878788,
+    "TP": 100,
+    "FP": 708,
+    "FN": 164
+   }
+  ],
+  "high_purity_ngrams": 0,
+  "high_purity_coverage_train_amputations": 0.0,
+  "high_purity_rule_2023": {
+   "F1_2023": 0.0,
+   "precision_2023": 0.0,
+   "recall_2023": 0.0,
+   "TP": 0,
+   "FP": 0,
+   "FN": 264
+  }
+ },
+ "outcome_pre": {
+  "vocabulary": 2916,
+  "greedy_rule": {
+   "ngrams_selected": 97,
+   "first_ngrams": [
+    "finger between",
+    "finger got",
+    "pinching",
+    "pinch point",
+    "rotating",
+    "finger was",
+    "pinky finger",
+    "employee finger",
+    "pinched his",
+    "right middle",
+    "left middle",
+    "fingers were",
+    "his fingers",
+    "table saw",
+    "were caught",
+    "hand on",
+    "tip of",
+    "pulley",
+    "smashed",
+    "middle finger"
+   ],
+   "train_F1": 0.421674045962471,
+   "F1_2023": 0.45302013422818793,
+   "precision_2023": 0.4066265060240964,
+   "recall_2023": 0.5113636363636364,
+   "TP": 135,
+   "FP": 197,
+   "FN": 129
+  },
+  "top_single_by_train_F1": [
+   {
+    "ngram": "finger",
+    "train_F1": 0.22304557243423492,
+    "train_purity": 0.5626168224299065,
+    "F1_2023": 0.21604938271604937,
+    "precision_2023": 0.5833333333333334,
+    "recall_2023": 0.13257575757575757,
+    "TP": 35,
+    "FP": 25,
+    "FN": 229
+   },
+   {
+    "ngram": "was",
+    "train_F1": 0.22132655743450452,
+    "train_purity": 0.13655530327602985,
+    "F1_2023": 0.25506867233485936,
+    "precision_2023": 0.1541501976284585,
+    "recall_2023": 0.7386363636363636,
+    "TP": 195,
+    "FP": 1070,
+    "FN": 69
+   },
+   {
+    "ngram": "employee was",
+    "train_F1": 0.21622135589997143,
+    "train_purity": 0.13611875972704418,
+    "F1_2023": 0.2501718213058419,
+    "precision_2023": 0.1528127623845508,
+    "recall_2023": 0.6893939393939394,
+    "TP": 182,
+    "FP": 1009,
+    "FN": 82
+   },
+   {
+    "ngram": "employee",
+    "train_F1": 0.20153953813855843,
+    "train_purity": 0.12115546414882677,
+    "F1_2023": 0.2488945041061276,
+    "precision_2023": 0.14935557240333586,
+    "recall_2023": 0.7462121212121212,
+    "TP": 197,
+    "FP": 1122,
+    "FN": 67
+   },
+   {
+    "ngram": "an employee",
+    "train_F1": 0.19801820671876258,
+    "train_purity": 0.11991413796467948,
+    "F1_2023": 0.24516129032258063,
+    "precision_2023": 0.14774494556765164,
+    "recall_2023": 0.7196969696969697,
+    "TP": 190,
+    "FP": 1096,
+    "FN": 74
+   },
+   {
+    "ngram": "an",
+    "train_F1": 0.19798710489070606,
+    "train_purity": 0.1192912639757438,
+    "F1_2023": 0.24556962025316456,
+    "precision_2023": 0.1474164133738602,
+    "recall_2023": 0.7348484848484849,
+    "TP": 194,
+    "FP": 1122,
+    "FN": 70
+   },
+   {
+    "ngram": "between",
+    "train_F1": 0.18143754361479414,
+    "train_purity": 0.37037037037037035,
+    "F1_2023": 0.20348837209302326,
+    "precision_2023": 0.4375,
+    "recall_2023": 0.13257575757575757,
+    "TP": 35,
+    "FP": 45,
+    "FN": 229
+   },
+   {
+    "ngram": "the",
+    "train_F1": 0.17648121387283236,
+    "train_purity": 0.10967669510552312,
+    "F1_2023": 0.23590504451038577,
+    "precision_2023": 0.1466789667896679,
+    "recall_2023": 0.6022727272727273,
+    "TP": 159,
+    "FP": 925,
+    "FN": 105
+   },
+   {
+    "ngram": "of",
+    "train_F1": 0.16712021770449814,
+    "train_purity": 0.1278471711976488,
+    "F1_2023": 0.2041343669250646,
+    "precision_2023": 0.15490196078431373,
+    "recall_2023": 0.29924242424242425,
+    "TP": 79,
+    "FP": 431,
+    "FN": 185
+   },
+   {
+    "ngram": "caught",
+    "train_F1": 0.16601907453196751,
+    "train_purity": 0.3523238380809595,
+    "F1_2023": 0.22905027932960895,
+    "precision_2023": 0.43617021276595747,
+    "recall_2023": 0.1553030303030303,
+    "TP": 41,
+    "FP": 53,
+    "FN": 223
+   }
+  ],
+  "high_purity_ngrams": 0,
+  "high_purity_coverage_train_amputations": 0.0,
+  "high_purity_rule_2023": {
+   "F1_2023": 0.0,
+   "precision_2023": 0.0,
+   "recall_2023": 0.0,
+   "TP": 0,
+   "FP": 0,
+   "FN": 264
+  }
+ },
+ "strict_pre": {
+  "vocabulary": 2732,
+  "greedy_rule": {
+   "ngrams_selected": 117,
+   "first_ngrams": [
+    "pinching",
+    "pinch point",
+    "rotating",
+    "pinched his",
+    "table saw",
+    "were caught",
+    "pulley",
+    "smashed",
+    "pinch",
+    "and pinched",
+    "was pinched",
+    "pinched between",
+    "placed his",
+    "drill bit",
+    "his glove",
+    "an auger",
+    "closing",
+    "crane operator",
+    "maskplaceholder between",
+    "maskplaceholder got"
+   ],
+   "train_F1": 0.4002331455216631,
+   "F1_2023": 0.4067796610169492,
+   "precision_2023": 0.34285714285714286,
+   "recall_2023": 0.5,
+   "TP": 132,
+   "FP": 253,
+   "FN": 132
+  },
+  "top_single_by_train_F1": [
+   {
+    "ngram": "was",
+    "train_F1": 0.22132655743450452,
+    "train_purity": 0.13655530327602985,
+    "F1_2023": 0.25506867233485936,
+    "precision_2023": 0.1541501976284585,
+    "recall_2023": 0.7386363636363636,
+    "TP": 195,
+    "FP": 1070,
+    "FN": 69
+   },
+   {
+    "ngram": "employee was",
+    "train_F1": 0.21622135589997143,
+    "train_purity": 0.13611875972704418,
+    "F1_2023": 0.2501718213058419,
+    "precision_2023": 0.1528127623845508,
+    "recall_2023": 0.6893939393939394,
+    "TP": 182,
+    "FP": 1009,
+    "FN": 82
+   },
+   {
+    "ngram": "employee",
+    "train_F1": 0.20153953813855843,
+    "train_purity": 0.12115546414882677,
+    "F1_2023": 0.2488945041061276,
+    "precision_2023": 0.14935557240333586,
+    "recall_2023": 0.7462121212121212,
+    "TP": 197,
+    "FP": 1122,
+    "FN": 67
+   },
+   {
+    "ngram": "an employee",
+    "train_F1": 0.19801820671876258,
+    "train_purity": 0.11991413796467948,
+    "F1_2023": 0.24516129032258063,
+    "precision_2023": 0.14774494556765164,
+    "recall_2023": 0.7196969696969697,
+    "TP": 190,
+    "FP": 1096,
+    "FN": 74
+   },
+   {
+    "ngram": "an",
+    "train_F1": 0.19798710489070606,
+    "train_purity": 0.1192912639757438,
+    "F1_2023": 0.24556962025316456,
+    "precision_2023": 0.1474164133738602,
+    "recall_2023": 0.7348484848484849,
+    "TP": 194,
+    "FP": 1122,
+    "FN": 70
+   },
+   {
+    "ngram": "between",
+    "train_F1": 0.18143754361479414,
+    "train_purity": 0.37037037037037035,
+    "F1_2023": 0.20348837209302326,
+    "precision_2023": 0.4375,
+    "recall_2023": 0.13257575757575757,
+    "TP": 35,
+    "FP": 45,
+    "FN": 229
+   },
+   {
+    "ngram": "the",
+    "train_F1": 0.17648121387283236,
+    "train_purity": 0.10967669510552312,
+    "F1_2023": 0.23590504451038577,
+    "precision_2023": 0.1466789667896679,
+    "recall_2023": 0.6022727272727273,
+    "TP": 159,
+    "FP": 925,
+    "FN": 105
+   },
+   {
+    "ngram": "of",
+    "train_F1": 0.16712021770449814,
+    "train_purity": 0.1278471711976488,
+    "F1_2023": 0.2041343669250646,
+    "precision_2023": 0.15490196078431373,
+    "recall_2023": 0.29924242424242425,
+    "TP": 79,
+    "FP": 431,
+    "FN": 185
+   },
+   {
+    "ngram": "caught",
+    "train_F1": 0.16601907453196751,
+    "train_purity": 0.3523238380809595,
+    "F1_2023": 0.22905027932960895,
+    "precision_2023": 0.43617021276595747,
+    "recall_2023": 0.1553030303030303,
+    "TP": 41,
+    "FP": 53,
+    "FN": 223
+   },
+   {
+    "ngram": "to",
+    "train_F1": 0.1612541993281075,
+    "train_purity": 0.11033543333900903,
+    "F1_2023": 0.18885741265344666,
+    "precision_2023": 0.12578616352201258,
+    "recall_2023": 0.3787878787878788,
+    "TP": 100,
+    "FP": 695,
+    "FN": 164
+   }
+  ],
+  "high_purity_ngrams": 0,
+  "high_purity_coverage_train_amputations": 0.0,
+  "high_purity_rule_2023": {
+   "F1_2023": 0.0,
+   "precision_2023": 0.0,
+   "recall_2023": 0.0,
+   "TP": 0,
+   "FP": 0,
+   "FN": 264
+  }
+ },
+ "coded_purity_coverage": {
+  "Nature (full)": {
+   "high_purity_codes": 1,
+   "high_purity_coverage_train_amputations": 0.9852125693160814,
+   "high_purity_rule_2023": {
+    "F1_2023": 0.9886792452830189,
+    "precision_2023": 0.9849624060150376,
+    "recall_2023": 0.9924242424242424,
+    "TP": 262,
+    "FP": 4,
+    "FN": 2
+   }
+  },
+  "Nature (division)": {
+   "high_purity_codes": 0,
+   "high_purity_coverage_train_amputations": 0.0,
+   "high_purity_rule_2023": {
+    "F1_2023": 0.0,
+    "precision_2023": 0.0,
+    "recall_2023": 0.0,
+    "TP": 0,
+    "FP": 0,
+    "FN": 264
+   }
+  },
+  "Part of Body (full)": {
+   "high_purity_codes": 2,
+   "high_purity_coverage_train_amputations": 0.7583179297597042,
+   "high_purity_rule_2023": {
+    "F1_2023": 0.8151447661469933,
+    "precision_2023": 0.9891891891891892,
+    "recall_2023": 0.6931818181818182,
+    "TP": 183,
+    "FP": 2,
+    "FN": 81
+   }
+  },
+  "Part of Body (division)": {
+   "high_purity_codes": 0,
+   "high_purity_coverage_train_amputations": 0.0,
+   "high_purity_rule_2023": {
+    "F1_2023": 0.0,
+    "precision_2023": 0.0,
+    "recall_2023": 0.0,
+    "TP": 0,
+    "FP": 0,
+    "FN": 264
+   }
+  },
+  "Event (full)": {
+   "high_purity_codes": 0,
+   "high_purity_coverage_train_amputations": 0.0,
+   "high_purity_rule_2023": {
+    "F1_2023": 0.0,
+    "precision_2023": 0.0,
+    "recall_2023": 0.0,
+    "TP": 0,
+    "FP": 0,
+    "FN": 264
+   }
+  },
+  "Event (division)": {
+   "high_purity_codes": 0,
+   "high_purity_coverage_train_amputations": 0.0,
+   "high_purity_rule_2023": {
+    "F1_2023": 0.0,
+    "precision_2023": 0.0,
+    "recall_2023": 0.0,
+    "TP": 0,
+    "FP": 0,
+    "FN": 264
+   }
+  },
+  "Source (full)": {
+   "high_purity_codes": 0,
+   "high_purity_coverage_train_amputations": 0.0,
+   "high_purity_rule_2023": {
+    "F1_2023": 0.0,
+    "precision_2023": 0.0,
+    "recall_2023": 0.0,
+    "TP": 0,
+    "FP": 0,
+    "FN": 264
+   }
+  },
+  "Source (division)": {
+   "high_purity_codes": 0,
+   "high_purity_coverage_train_amputations": 0.0,
+   "high_purity_rule_2023": {
+    "F1_2023": 0.0,
+    "precision_2023": 0.0,
+    "recall_2023": 0.0,
+    "TP": 0,
+    "FP": 0,
+    "FN": 264
+   }
+  }
+ }
+}

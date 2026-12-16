@@ -1,0 +1,25 @@
+{
+ "strict": {
+  "val2023_AP": 0.8928,
+  "mask_tokens_per_narrative": 3.08
+ },
+ "strict_ext": {
+  "val2023_AP": 0.882,
+  "mask_tokens_per_narrative": 3.59
+ },
+ "strict_fx": {
+  "val2023_AP": 0.8804,
+  "mask_tokens_per_narrative": 3.32
+ },
+ "strict_all": {
+  "val2023_AP": 0.8728,
+  "mask_tokens_per_narrative": 3.83
+ },
+ "fx_words_share_development": {
+  "other": 0.2087,
+  "amputation": 0.0212,
+  "other_n": 3124,
+  "amputation_n": 57
+ },
+ "difference_ext_minus_strict": -0.0108
+}

@@ -1,0 +1,30 @@
+{
+ "lead_counts_amputation": [
+  43,
+  0,
+  9,
+  195
+ ],
+ "lead_counts_other": [
+  1225,
+  0,
+  2,
+  17
+ ],
+ "mean_weight_amputation": [
+  0.24071535468101501,
+  0.1900113970041275,
+  0.2542264759540558,
+  0.3150469958782196
+ ],
+ "mean_weight_other": [
+  0.7650308012962341,
+  0.012470543384552002,
+  0.20345310866832733,
+  0.019044991582632065
+ ],
+ "cramers_v_label": 0.845,
+ "cramers_v_event": 0.348,
+ "cramers_v_source": 0.223,
+ "cramers_v_event_within_amputation": 0.218
+}

@@ -1,0 +1,23 @@
+{
+ "csv": "data/cohort_2015_feb2025.csv.gz",
+ "fresh": "data/test_mar_dec2025.csv",
+ "tasks": [
+  {
+   "name": "confirm2lr",
+   "fold": "confirm",
+   "text": "strict",
+   "attrs": "intake",
+   "families": [
+    "Fine-tuned MPNet"
+   ],
+   "frozen_configs": {
+    "Fine-tuned MPNet": {
+     "lr": 5e-05,
+     "loss": "bce",
+     "epochs": 4,
+     "head_lr": 0.001
+    }
+   }
+  }
+ ]
+}

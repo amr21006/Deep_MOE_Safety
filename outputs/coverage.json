@@ -1,0 +1,37 @@
+{
+ "Primary NAICS": {
+  "high_purity_values": 0,
+  "high_purity_coverage_train_amputations": 0.0,
+  "max_purity_support20": 0.4482758620689655
+ },
+ "Site location (1-degree cell)": {
+  "high_purity_values": 0,
+  "high_purity_coverage_train_amputations": 0.0,
+  "max_purity_support20": 0.4
+ },
+ "Month": {
+  "high_purity_values": 0,
+  "high_purity_coverage_train_amputations": 0.0,
+  "max_purity_support20": 0.1696113074204947
+ },
+ "Weekday": {
+  "high_purity_values": 0,
+  "high_purity_coverage_train_amputations": 0.0,
+  "max_purity_support20": 0.1579144786196549
+ },
+ "Quarter": {
+  "high_purity_values": 0,
+  "high_purity_coverage_train_amputations": 0.0,
+  "max_purity_support20": 0.16604938271604938
+ },
+ "Inspection flag": {
+  "high_purity_values": 0,
+  "high_purity_coverage_train_amputations": 0.0,
+  "max_purity_support20": 0.17224231464737794
+ },
+ "Secondary-source flag": {
+  "high_purity_values": 0,
+  "high_purity_coverage_train_amputations": 0.0,
+  "max_purity_support20": 0.19113539769277474
+ }
+}
