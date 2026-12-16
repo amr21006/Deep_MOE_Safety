@@ -1,0 +1,32 @@
+{
+ "family": "Histogram gradient boosting",
+ "n_features": 806,
+ "tfidf_vocabulary": 34060,
+ "selected": {
+  "max_leaf_nodes": 15,
+  "learning_rate": 0.05
+ },
+ "seed_info": [
+  {
+   "train_seconds": 10.010177612304688,
+   "test_inference_seconds": 0.027868032455444336
+  },
+  {
+   "train_seconds": 9.80382251739502,
+   "test_inference_seconds": 0.033537864685058594
+  },
+  {
+   "train_seconds": 9.1269052028656,
+   "test_inference_seconds": 0.04282236099243164
+  },
+  {
+   "train_seconds": 8.012710094451904,
+   "test_inference_seconds": 0.05166316032409668
+  },
+  {
+   "train_seconds": 11.391263723373413,
+   "test_inference_seconds": 0.06045961380004883
+  }
+ ],
+ "val_AP_ensemble": 0.8225450408798989
+}

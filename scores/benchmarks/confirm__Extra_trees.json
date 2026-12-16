@@ -1,0 +1,32 @@
+{
+ "family": "Extra trees",
+ "n_features": 806,
+ "tfidf_vocabulary": 34060,
+ "selected": {
+  "max_features": 0.1,
+  "min_samples_leaf": 3
+ },
+ "seed_info": [
+  {
+   "train_seconds": 23.087067365646362,
+   "test_inference_seconds": 0.2023618221282959
+  },
+  {
+   "train_seconds": 22.681505918502808,
+   "test_inference_seconds": 0.19425368309020996
+  },
+  {
+   "train_seconds": 22.360342502593994,
+   "test_inference_seconds": 0.18424296379089355
+  },
+  {
+   "train_seconds": 22.240233898162842,
+   "test_inference_seconds": 0.2001047134399414
+  },
+  {
+   "train_seconds": 22.41346764564514,
+   "test_inference_seconds": 0.21279096603393555
+  }
+ ],
+ "val_AP_ensemble": 0.7626782365714456
+}

@@ -1,0 +1,37 @@
+{
+ "family": "LightGBM",
+ "n_features": 806,
+ "tfidf_vocabulary": 34060,
+ "selected": {
+  "num_leaves": 15,
+  "learning_rate": 0.05
+ },
+ "seed_info": [
+  {
+   "train_seconds": 325.52726316452026,
+   "test_inference_seconds": 0.026986122131347656,
+   "best_iteration": 551
+  },
+  {
+   "train_seconds": 308.33599758148193,
+   "test_inference_seconds": 0.03194928169250488,
+   "best_iteration": 519
+  },
+  {
+   "train_seconds": 324.43777799606323,
+   "test_inference_seconds": 0.023838520050048828,
+   "best_iteration": 555
+  },
+  {
+   "train_seconds": 256.84425377845764,
+   "test_inference_seconds": 0.02297663688659668,
+   "best_iteration": 419
+  },
+  {
+   "train_seconds": 287.8877944946289,
+   "test_inference_seconds": 0.01917433738708496,
+   "best_iteration": 485
+  }
+ ],
+ "val_AP_ensemble": 0.8452952684771781
+}

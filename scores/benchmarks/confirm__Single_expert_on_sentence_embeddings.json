@@ -1,0 +1,57 @@
+{
+ "family": "Single expert on sentence embeddings",
+ "n_features": 806,
+ "selected": {
+  "d_model": 48,
+  "heads": 4,
+  "K": 1,
+  "hidden": 128,
+  "tau": 1.0,
+  "dropout": 0.1,
+  "lr": 0.0005,
+  "loss": [
+   "focal",
+   0.5,
+   1.0
+  ],
+  "lb": 0.0
+ },
+ "seed_info": [
+  {
+   "train_seconds": 101.013596534729,
+   "best_epoch": 10,
+   "test_inference_seconds": 0.0476078987121582,
+   "parameters": 216209,
+   "peak_gpu_mb": null
+  },
+  {
+   "train_seconds": 105.04809832572937,
+   "best_epoch": 7,
+   "test_inference_seconds": 0.04084634780883789,
+   "parameters": 216209,
+   "peak_gpu_mb": null
+  },
+  {
+   "train_seconds": 104.50387454032898,
+   "best_epoch": 6,
+   "test_inference_seconds": 0.039984941482543945,
+   "parameters": 216209,
+   "peak_gpu_mb": null
+  },
+  {
+   "train_seconds": 101.14569091796875,
+   "best_epoch": 3,
+   "test_inference_seconds": 0.05466890335083008,
+   "parameters": 216209,
+   "peak_gpu_mb": null
+  },
+  {
+   "train_seconds": 99.95540308952332,
+   "best_epoch": 3,
+   "test_inference_seconds": 0.04273533821105957,
+   "parameters": 216209,
+   "peak_gpu_mb": null
+  }
+ ],
+ "val_AP_ensemble": 0.8691689262561548
+}

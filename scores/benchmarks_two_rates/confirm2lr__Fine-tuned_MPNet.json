@@ -1,0 +1,48 @@
+{
+ "family": "Fine-tuned MPNet",
+ "n_features": 806,
+ "selected": {
+  "lr": 5e-05,
+  "loss": "bce",
+  "epochs": 4,
+  "head_lr": 0.001
+ },
+ "seed_info": [
+  {
+   "train_seconds": 288.6593277454376,
+   "best_epoch": 3,
+   "test_inference_seconds": 1.6890149116516113,
+   "parameters": 109693313,
+   "peak_gpu_mb": 4029.4375
+  },
+  {
+   "train_seconds": 288.5793149471283,
+   "best_epoch": 2,
+   "test_inference_seconds": 1.7074682712554932,
+   "parameters": 109693313,
+   "peak_gpu_mb": 4038.1875
+  },
+  {
+   "train_seconds": 288.74353647232056,
+   "best_epoch": 2,
+   "test_inference_seconds": 1.6990196704864502,
+   "parameters": 109693313,
+   "peak_gpu_mb": 4048.6875
+  },
+  {
+   "train_seconds": 289.8012945652008,
+   "best_epoch": 3,
+   "test_inference_seconds": 1.7039968967437744,
+   "parameters": 109693313,
+   "peak_gpu_mb": 4051.9375
+  },
+  {
+   "train_seconds": 290.2505090236664,
+   "best_epoch": 3,
+   "test_inference_seconds": 1.7036871910095215,
+   "parameters": 109693313,
+   "peak_gpu_mb": 4047.4375
+  }
+ ],
+ "val_AP_ensemble": 0.9444617321368268
+}

@@ -1,0 +1,36 @@
+{
+ "family": "XGBoost",
+ "n_features": 806,
+ "selected": {
+  "max_depth": 4,
+  "learning_rate": 0.1
+ },
+ "seed_info": [
+  {
+   "train_seconds": 15.969374656677246,
+   "test_inference_seconds": 0.005953550338745117,
+   "best_iteration": 417
+  },
+  {
+   "train_seconds": 63.77255320549011,
+   "test_inference_seconds": 0.012866973876953125,
+   "best_iteration": 1778
+  },
+  {
+   "train_seconds": 36.03559732437134,
+   "test_inference_seconds": 0.00854802131652832,
+   "best_iteration": 844
+  },
+  {
+   "train_seconds": 42.668495655059814,
+   "test_inference_seconds": 0.012250661849975586,
+   "best_iteration": 1236
+  },
+  {
+   "train_seconds": 41.84898376464844,
+   "test_inference_seconds": 0.011771678924560547,
+   "best_iteration": 1041
+  }
+ ],
+ "val_AP_ensemble": 0.8538972038166465
+}

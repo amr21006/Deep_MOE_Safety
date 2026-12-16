@@ -1,0 +1,16 @@
+{
+ "family": "Support vector machine (RBF)",
+ "n_features": 806,
+ "tfidf_vocabulary": 34060,
+ "selected": {
+  "C": 10.0,
+  "gamma_scale": 1.0
+ },
+ "seed_info": [
+  {
+   "train_seconds": 80.86866617202759,
+   "test_inference_seconds": 4.264557123184204
+  }
+ ],
+ "val_AP_ensemble": 0.8764995765183804
+}

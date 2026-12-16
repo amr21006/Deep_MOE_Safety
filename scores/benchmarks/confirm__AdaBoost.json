@@ -1,0 +1,17 @@
+{
+ "family": "AdaBoost",
+ "n_features": 806,
+ "tfidf_vocabulary": 34060,
+ "selected": {
+  "n_estimators": 300,
+  "learning_rate": 0.5,
+  "depth": 2
+ },
+ "seed_info": [
+  {
+   "train_seconds": 1033.3340075016022,
+   "test_inference_seconds": 0.2537202835083008
+  }
+ ],
+ "val_AP_ensemble": 0.7918793246975683
+}

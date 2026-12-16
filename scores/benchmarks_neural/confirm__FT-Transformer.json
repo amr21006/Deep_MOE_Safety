@@ -1,0 +1,49 @@
+{
+ "family": "FT-Transformer",
+ "n_features": 806,
+ "selected": {
+  "d": 64,
+  "layers": 2,
+  "dropout": 0.1,
+  "lr": 0.0001,
+  "loss": "bce"
+ },
+ "seed_info": [
+  {
+   "train_seconds": 103.68503594398499,
+   "best_epoch": 20,
+   "test_inference_seconds": 0.07976913452148438,
+   "parameters": 179285,
+   "peak_gpu_mb": 2841.888671875
+  },
+  {
+   "train_seconds": 120.78945422172546,
+   "best_epoch": 16,
+   "test_inference_seconds": 0.08314776420593262,
+   "parameters": 179285,
+   "peak_gpu_mb": 2842.11328125
+  },
+  {
+   "train_seconds": 117.46558427810669,
+   "best_epoch": 15,
+   "test_inference_seconds": 0.07789182662963867,
+   "parameters": 179285,
+   "peak_gpu_mb": 2842.11328125
+  },
+  {
+   "train_seconds": 118.39550685882568,
+   "best_epoch": 19,
+   "test_inference_seconds": 0.07722163200378418,
+   "parameters": 179285,
+   "peak_gpu_mb": 2842.11328125
+  },
+  {
+   "train_seconds": 121.28172302246094,
+   "best_epoch": 22,
+   "test_inference_seconds": 0.08328366279602051,
+   "parameters": 179285,
+   "peak_gpu_mb": 2842.11328125
+  }
+ ],
+ "val_AP_ensemble": 0.8530056569828299
+}

@@ -1,0 +1,53 @@
+{
+ "family": "MoE on sentence embeddings",
+ "n_features": 806,
+ "selected": {
+  "d_model": 48,
+  "heads": 4,
+  "K": 4,
+  "hidden": 128,
+  "tau": 0.7,
+  "dropout": 0.1,
+  "lr": 0.0005,
+  "loss": "bce_pw",
+  "lb": 0.0
+ },
+ "seed_info": [
+  {
+   "train_seconds": 362.6270184516907,
+   "best_epoch": 6,
+   "test_inference_seconds": 0.05577683448791504,
+   "parameters": 795768,
+   "peak_gpu_mb": null
+  },
+  {
+   "train_seconds": 687.0823867321014,
+   "best_epoch": 4,
+   "test_inference_seconds": 0.06892204284667969,
+   "parameters": 795768,
+   "peak_gpu_mb": null
+  },
+  {
+   "train_seconds": 611.9204001426697,
+   "best_epoch": 4,
+   "test_inference_seconds": 0.25153374671936035,
+   "parameters": 795768,
+   "peak_gpu_mb": null
+  },
+  {
+   "train_seconds": 948.9547924995422,
+   "best_epoch": 3,
+   "test_inference_seconds": 0.057266950607299805,
+   "parameters": 795768,
+   "peak_gpu_mb": null
+  },
+  {
+   "train_seconds": 383.5383195877075,
+   "best_epoch": 3,
+   "test_inference_seconds": 0.05614066123962402,
+   "parameters": 795768,
+   "peak_gpu_mb": null
+  }
+ ],
+ "val_AP_ensemble": 0.8639486347225638
+}

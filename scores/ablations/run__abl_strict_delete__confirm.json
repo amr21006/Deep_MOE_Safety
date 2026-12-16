@@ -1,0 +1,57 @@
+{
+ "name": "abl_strict_delete",
+ "fold": "confirm",
+ "cfg": {
+  "lr": 5e-05,
+  "head_lr": 0.001,
+  "epochs": 4,
+  "loss": "bce",
+  "d": 64,
+  "hidden": 128,
+  "tau": 1.0,
+  "dropout": 0.1,
+  "lb": 0.0,
+  "design": "expert_attention",
+  "K": 4,
+  "text": "strict_delete"
+ },
+ "val_AP": 0.9151930951999345,
+ "seed_info": [
+  {
+   "train_seconds": 251.11152291297913,
+   "best_epoch": 2,
+   "val_AP_by_epoch": [
+    0.8542829739179746,
+    0.9045857054740704,
+    0.879508454602748,
+    0.8959735090349255
+   ],
+   "parameters": 109925800,
+   "peak_gpu_mb": 4037.1064453125
+  },
+  {
+   "train_seconds": 252.32779479026794,
+   "best_epoch": 3,
+   "val_AP_by_epoch": [
+    0.8485034350947269,
+    0.8887444625454514,
+    0.9102683571130717,
+    0.9029319693025915
+   ],
+   "parameters": 109925800,
+   "peak_gpu_mb": 4053.39111328125
+  },
+  {
+   "train_seconds": 253.44666481018066,
+   "best_epoch": 4,
+   "val_AP_by_epoch": [
+    0.8547406634952726,
+    0.9023086967993409,
+    0.8985490804943106,
+    0.9120185840790408
+   ],
+   "parameters": 109925800,
+   "peak_gpu_mb": 4073.01123046875
+  }
+ ]
+}

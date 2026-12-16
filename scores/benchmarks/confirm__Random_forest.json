@@ -1,0 +1,32 @@
+{
+ "family": "Random forest",
+ "n_features": 806,
+ "tfidf_vocabulary": 34060,
+ "selected": {
+  "max_features": 0.1,
+  "min_samples_leaf": 3
+ },
+ "seed_info": [
+  {
+   "train_seconds": 222.6931128501892,
+   "test_inference_seconds": 0.19055771827697754
+  },
+  {
+   "train_seconds": 220.75302481651306,
+   "test_inference_seconds": 0.22423052787780762
+  },
+  {
+   "train_seconds": 217.94977235794067,
+   "test_inference_seconds": 0.23921775817871094
+  },
+  {
+   "train_seconds": 218.8691794872284,
+   "test_inference_seconds": 0.21002435684204102
+  },
+  {
+   "train_seconds": 218.59284162521362,
+   "test_inference_seconds": 0.21635842323303223
+  }
+ ],
+ "val_AP_ensemble": 0.7538507289932916
+}

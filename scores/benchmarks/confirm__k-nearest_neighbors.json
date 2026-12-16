@@ -1,0 +1,16 @@
+{
+ "family": "k-nearest neighbors",
+ "n_features": 806,
+ "tfidf_vocabulary": 34060,
+ "selected": {
+  "n_neighbors": 31,
+  "weights": "distance"
+ },
+ "seed_info": [
+  {
+   "train_seconds": 0.0156552791595459,
+   "test_inference_seconds": 0.5412876605987549
+  }
+ ],
+ "val_AP_ensemble": 0.8011828902749535
+}

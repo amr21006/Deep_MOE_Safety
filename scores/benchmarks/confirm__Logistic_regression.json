@@ -1,0 +1,15 @@
+{
+ "family": "Logistic regression",
+ "n_features": 806,
+ "tfidf_vocabulary": 34060,
+ "selected": {
+  "C": 0.03
+ },
+ "seed_info": [
+  {
+   "train_seconds": 2.9683234691619873,
+   "test_inference_seconds": 0.011834383010864258
+  }
+ ],
+ "val_AP_ensemble": 0.8636589118697364
+}
